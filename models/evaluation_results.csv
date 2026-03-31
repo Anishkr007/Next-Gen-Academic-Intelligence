@@ -1,0 +1,6 @@
+Model,Task,Metric 1,Metric 2
+Linear Regression,CGPA Prediction,R2: 0.9532,RMSE: 0.1966
+Random Forest,CGPA Prediction,R2: 0.9268,RMSE: 0.2461
+XGBoost,CGPA Prediction,R2: 0.9305,RMSE: 0.2398
+Logistic Regression,Placement Prediction,Acc: 0.9478,F1: 0.8092
+Random Forest Classifier,Placement Prediction,Acc: 0.9415,F1: 0.7667
